@@ -1,0 +1,4 @@
+﻿l_english:
+ # Edicts
+ edict_alloys_boost:0 "mod – Alloys Production Program"
+ edict_alloys_boost_desc:0 "Launch a special industrial program that produces +500 alloys per month."

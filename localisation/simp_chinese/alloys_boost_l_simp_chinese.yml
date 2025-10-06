@@ -1,0 +1,4 @@
+﻿l_simp_chinese:
+ # Edicts
+ edict_alloys_boost:0 "模组 – 合金生产计划"
+ edict_alloys_boost_desc:0 "启动特殊工业计划，每月生产+500合金。"
